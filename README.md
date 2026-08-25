@@ -10,7 +10,7 @@ I combine clean frontend development with thoughtful UX design to build interfac
 
 ## 🌐 Live Portfolio
 
-🔗 **[Visit My Portfolio](YOUR-VERCEL-LINK-HERE)**
+🔗 **Visit My Portfolio :** https://ayesha-khalid-portfolio.vercel.app/
 
 ## 💫 What I Do
 
@@ -90,11 +90,10 @@ My goal is to create digital products that are not only visually appealing but a
 
 ## 📬 Connect With Me
 
-💼 **LinkedIn:** YOUR-LINKEDIN-LINK
+💼 **LinkedIn:** www.linkedin.com/in/engineer-ayesha-4b93683a6
 🐙 **GitHub:** https://github.com/Engineer-Ayesha
-🌐 **Portfolio:** YOUR-VERCEL-LINK
+🌐 **Portfolio:** https://ayesha-khalid-portfolio.vercel.app/
 
----
 
 ⭐ If you find my work interesting, feel free to explore my projects and connect with me!
 
