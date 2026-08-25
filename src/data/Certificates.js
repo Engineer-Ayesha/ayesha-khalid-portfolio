@@ -36,5 +36,4 @@ const certificates = [
     issuer: "Google",
   },
 ];
-
 export default certificates;

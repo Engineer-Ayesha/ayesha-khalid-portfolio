@@ -11,7 +11,6 @@ const projects = [
     github: "https://github.com/Engineer-Ayesha/Taskpilot-AI",
     live: "https://taskpilot-ai-app.netlify.app/login",
   },
-
   {
     id: "shopsphere",
     title: "ShopSphere",
@@ -24,7 +23,6 @@ const projects = [
     github: "https://github.com/Engineer-Ayesha/ShopSphere-ecommerce",
     live: "https://shopshere-ecommerce.netlify.app/",
   },
-
   {
     id: "inotebook",
     title: "iNotebook",
@@ -37,7 +35,6 @@ const projects = [
     github: "https://github.com/Engineer-Ayesha/iNotebook-MERN-App",
     live: "https://inotebook-mern-app.netlify.app/login",
   },
-
   {
     id: "apexcify-technologies",
     title: "ApexCify Technologies",
@@ -50,7 +47,6 @@ const projects = [
     github: "https://github.com/Engineer-Ayesha/Apexcify-Technologys-Website",
     live: "https://engineer-ayesha.github.io/Apexcify-Technologys-Website/",
   },
-
   {
     id: "currency-converter",
     title: "Currency Converter",
@@ -63,7 +59,6 @@ const projects = [
     github: "https://github.com/Engineer-Ayesha/Currency-Converter",
     live: "https://engineer-ayesha.github.io/Currency-Converter/",
   },
-
   {
     id: "todo-list",
     title: "To-Do List",
@@ -77,5 +72,4 @@ const projects = [
     live: "https://engineer-ayesha.github.io/To-Do-list/",
   },
 ];
-
 export default projects;

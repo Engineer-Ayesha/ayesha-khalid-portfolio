@@ -1,7 +1,6 @@
 import { motion } from "framer-motion";
 import projects from "../data/Projects";
 import ProjectCard from "../components/ProjectCard";
-
 function Projects() {
   const cardVariants = {
     hidden: {
@@ -17,25 +16,21 @@ function Projects() {
       },
     },
   };
-
   return (
     <main className="projects-page">
       <section className="projects-hero">
         <div className="projects-page-container">
           <p className="section-eyebrow">MY WORK</p>
-
           <h1>
             Frontend projects
             <span>built with purpose.</span>
           </h1>
-
           <p className="projects-page-description">
             A collection of responsive web applications and digital experiences
             I have designed and developed.
           </p>
         </div>
       </section>
-
       <section className="all-projects">
         <div className="projects-page-container">
           <div className="projects-grid">
@@ -56,5 +51,4 @@ function Projects() {
     </main>
   );
 }
-
 export default Projects;

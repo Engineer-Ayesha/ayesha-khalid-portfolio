@@ -1,12 +1,10 @@
 import { ArrowDown, ArrowUpRight } from "lucide-react";
 import { motion } from "framer-motion";
 import profileImage from "../assets/images/profile/profileimage.png";
-
 function Hero() {
   return (
     <section className="hero" id="home">
       <div className="hero-container">
-
         <motion.div
           className="hero-content"
           initial={{ opacity: 0, x: -50 }}
@@ -21,7 +19,6 @@ function Hero() {
           >
             FRONTEND DEVELOPER <span>×</span> UX DESIGNER
           </motion.p>
-
           <motion.h1
             className="hero-title"
             initial={{ opacity: 0, y: 30 }}
@@ -31,17 +28,15 @@ function Hero() {
             I design & build
             <span>digital experiences.</span>
           </motion.h1>
-
           <motion.p
             className="hero-description"
             initial={{ opacity: 0, y: 25 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.5, duration: 0.7 }}
           >
-            I create modern, responsive and user-focused digital
-            experiences that combine clean development with thoughtful UX.
+            I create modern, responsive and user-focused digital experiences
+            that combine clean development with thoughtful UX.
           </motion.p>
-
           <motion.div
             className="hero-buttons"
             initial={{ opacity: 0, y: 20 }}
@@ -52,12 +47,10 @@ function Hero() {
               View My Work
               <ArrowUpRight size={19} />
             </a>
-
             <a href="/contact" className="hero-btn secondary-btn">
               Let's Work Together
             </a>
           </motion.div>
-
           <motion.a
             href="#work"
             className="hero-scroll"
@@ -69,7 +62,6 @@ function Hero() {
             <ArrowDown size={17} />
           </motion.a>
         </motion.div>
-
         <motion.div
           className="hero-visual"
           initial={{ opacity: 0, scale: 0.9, x: 40 }}
@@ -83,10 +75,8 @@ function Hero() {
               className="hero-profile-image"
             />
           </div>
-
           <div className="hero-orb orb-one"></div>
           <div className="hero-orb orb-two"></div>
-
           <motion.div
             className="hero-card hero-card-small"
             animate={{ y: [0, -12, 0], rotate: [8, 5, 8] }}
@@ -100,10 +90,8 @@ function Hero() {
             <span>&lt;/&gt;</span>
           </motion.div>
         </motion.div>
-
       </div>
     </section>
   );
 }
-
 export default Hero;

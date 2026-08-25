@@ -8,10 +8,8 @@ const certificateImages = {
 };
 function CertificateCard({ certificate }) {
   const image = certificateImages[certificate.id];
-
   return (
     <article className="certificate-card">
-
       <div className="certificate-image-wrapper">
         <img
           src={image}
@@ -19,19 +17,12 @@ function CertificateCard({ certificate }) {
           className="certificate-image"
         />
       </div>
-
       <div className="certificate-content">
-        <span className="certificate-type">
-          {certificate.type}
-        </span>
-
+        <span className="certificate-type">{certificate.type}</span>
         <h3>{certificate.title}</h3>
-
         <p>{certificate.issuer}</p>
       </div>
-
     </article>
   );
 }
-
 export default CertificateCard;

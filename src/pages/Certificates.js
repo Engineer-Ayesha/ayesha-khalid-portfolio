@@ -1,36 +1,24 @@
 import { motion } from "framer-motion";
 import certificates from "../data/Certificates";
 import CertificateCard from "../components/CertificateCard";
-
 function Certificates() {
   return (
     <main className="certificates-page">
-
       <section className="certificates-hero">
         <div className="certificates-page-container">
-
-          <p className="section-eyebrow">
-            CREDENTIALS
-          </p>
-
+          <p className="section-eyebrow">CREDENTIALS</p>
           <h1>
-            Certificates &
-            <span>achievements.</span>
+            Certificates &<span>achievements.</span>
           </h1>
-
           <p className="certificates-page-description">
-            A collection of certifications and professional achievements
-            that reflect my continuous learning and growth.
+            A collection of certifications and professional achievements that
+            reflect my continuous learning and growth.
           </p>
-
         </div>
       </section>
-
       <section className="all-certificates">
         <div className="certificates-page-container">
-
           <div className="certificates-grid">
-
             {certificates.map((certificate) => (
               <motion.div
                 key={certificate.id}
@@ -51,19 +39,13 @@ function Certificates() {
                   ease: "easeOut",
                 }}
               >
-                <CertificateCard
-                  certificate={certificate}
-                />
+                <CertificateCard certificate={certificate} />
               </motion.div>
             ))}
-
           </div>
-
         </div>
       </section>
-
     </main>
   );
 }
-
 export default Certificates;

@@ -2,22 +2,18 @@ import { Menu, X, Sun, Moon } from "lucide-react";
 import { useState } from "react";
 import { Link, NavLink } from "react-router-dom";
 import { useTheme } from "../context/ThemeContext";
-
 function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
   const { theme, toggleTheme } = useTheme();
-
   const closeMenu = () => {
     setMenuOpen(false);
   };
-
   return (
     <header className="navbar">
       <div className="navbar-container">
         <Link to="/" className="navbar-logo" onClick={closeMenu}>
           AY<span>.</span>
         </Link>
-
         <nav className={`navbar-links ${menuOpen ? "active" : ""}`}>
           <NavLink
             to="/"
@@ -27,7 +23,6 @@ function Navbar() {
           >
             Home
           </NavLink>
-
           <NavLink
             to="/projects"
             onClick={closeMenu}
@@ -35,7 +30,6 @@ function Navbar() {
           >
             Work
           </NavLink>
-
           <NavLink
             to="/ux-case-studies"
             onClick={closeMenu}
@@ -43,7 +37,6 @@ function Navbar() {
           >
             UX Case Studies
           </NavLink>
-
           <NavLink
             to="/about"
             onClick={closeMenu}
@@ -58,11 +51,9 @@ function Navbar() {
           >
             Certificates
           </NavLink>
-
           <NavLink to="/contact" onClick={closeMenu}>
             Contact
           </NavLink>
-
           <NavLink
             to="/contact"
             className="nav-hire-btn mobile-hire-btn"
@@ -71,7 +62,6 @@ function Navbar() {
             Hire Me
           </NavLink>
         </nav>
-
         <div className="navbar-actions">
           <button
             className="theme-toggle"
@@ -80,7 +70,6 @@ function Navbar() {
           >
             {theme === "light" ? <Moon size={20} /> : <Sun size={20} />}
           </button>
-
           <button
             className="menu-toggle"
             onClick={() => setMenuOpen(!menuOpen)}
@@ -93,5 +82,4 @@ function Navbar() {
     </header>
   );
 }
-
 export default Navbar;

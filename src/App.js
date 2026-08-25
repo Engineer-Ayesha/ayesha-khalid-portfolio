@@ -31,11 +31,9 @@ function PageTransition({ children }) {
 }
 function AnimatedRoutes() {
   const location = useLocation();
-
   return (
     <AnimatePresence mode="wait">
       <Routes location={location} key={location.pathname}>
-
         <Route
           path="/"
           element={
@@ -44,7 +42,6 @@ function AnimatedRoutes() {
             </PageTransition>
           }
         />
-
         <Route
           path="/projects"
           element={
@@ -53,7 +50,6 @@ function AnimatedRoutes() {
             </PageTransition>
           }
         />
-
         <Route
           path="/ux-case-studies"
           element={
@@ -62,7 +58,6 @@ function AnimatedRoutes() {
             </PageTransition>
           }
         />
-
         <Route
           path="/about"
           element={
@@ -71,7 +66,6 @@ function AnimatedRoutes() {
             </PageTransition>
           }
         />
-
         <Route
           path="/certificates"
           element={
@@ -80,7 +74,6 @@ function AnimatedRoutes() {
             </PageTransition>
           }
         />
-
         <Route
           path="/contact"
           element={
@@ -89,7 +82,6 @@ function AnimatedRoutes() {
             </PageTransition>
           }
         />
-
         <Route
           path="/projects/:id"
           element={
@@ -98,7 +90,6 @@ function AnimatedRoutes() {
             </PageTransition>
           }
         />
-
         <Route
           path="/case-studies/:id"
           element={
@@ -107,7 +98,6 @@ function AnimatedRoutes() {
             </PageTransition>
           }
         />
-
         <Route
           path="*"
           element={
@@ -116,27 +106,20 @@ function AnimatedRoutes() {
             </PageTransition>
           }
         />
-
       </Routes>
     </AnimatePresence>
   );
 }
-
 function App() {
   return (
     <ThemeProvider>
       <BrowserRouter>
-      <ScrollToTop/>
-
+        <ScrollToTop />
         <Navbar />
-
         <AnimatedRoutes />
-
         <Footer />
-
       </BrowserRouter>
     </ThemeProvider>
   );
 }
-
 export default App;

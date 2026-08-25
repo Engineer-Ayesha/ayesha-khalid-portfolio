@@ -17,7 +17,6 @@ function CaseStudyCard({ caseStudy }) {
           alt={`${caseStudy.title} UX case study`}
           className="case-study-image"
         />
-
         <div className="case-study-overlay">
           <a
             href={caseStudy.live}
@@ -30,18 +29,12 @@ function CaseStudyCard({ caseStudy }) {
           </a>
         </div>
       </div>
-
       <div className="case-study-content">
         <span className="case-study-category">{caseStudy.category}</span>
-
         <h3>
-  <Link to={`/case-studies/${caseStudy.id}`}>
-    {caseStudy.title}
-  </Link>
-</h3>
-
+          <Link to={`/case-studies/${caseStudy.id}`}>{caseStudy.title}</Link>
+        </h3>
         <p>{caseStudy.description}</p>
-
         <div className="case-study-tags">
           {caseStudy.tags.map((tag) => (
             <span key={tag}>{tag}</span>
@@ -51,5 +44,4 @@ function CaseStudyCard({ caseStudy }) {
     </article>
   );
 }
-
 export default CaseStudyCard;

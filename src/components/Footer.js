@@ -1,6 +1,5 @@
 import { Link, NavLink } from "react-router-dom";
 import { Mail, ArrowUp } from "lucide-react";
-
 function Footer() {
   const scrollToTop = () => {
     window.scrollTo({
@@ -8,7 +7,6 @@ function Footer() {
       behavior: "smooth",
     });
   };
-
   return (
     <footer className="footer">
       <div className="footer-container">
@@ -18,22 +16,18 @@ function Footer() {
             <Link to="/" className="footer-logo">
               AY<span>.</span>
             </Link>
-
             <p>
               Frontend Developer & UX Designer creating thoughtful, responsive
               and meaningful digital experiences.
             </p>
-
             <button className="footer-top-btn" onClick={scrollToTop}>
               Back to top
               <ArrowUp size={16} />
             </button>
           </div>
-
           {/* NAVIGATION */}
           <div className="footer-navigation">
             <span className="footer-label">EXPLORE</span>
-
             <NavLink
               to="/"
               end
@@ -43,7 +37,6 @@ function Footer() {
             >
               Home
             </NavLink>
-
             <NavLink
               to="/projects"
               className={({ isActive }) =>
@@ -52,7 +45,6 @@ function Footer() {
             >
               Work
             </NavLink>
-
             <NavLink
               to="/ux-case-studies"
               className={({ isActive }) =>
@@ -61,7 +53,6 @@ function Footer() {
             >
               UX Case Studies
             </NavLink>
-
             <NavLink
               to="/about"
               className={({ isActive }) =>
@@ -70,7 +61,6 @@ function Footer() {
             >
               About
             </NavLink>
-
             <NavLink
               to="/certificates"
               className={({ isActive }) =>
@@ -79,7 +69,6 @@ function Footer() {
             >
               Certificates
             </NavLink>
-
             <NavLink
               to="/contact"
               className={({ isActive }) =>
@@ -89,21 +78,17 @@ function Footer() {
               Contact
             </NavLink>
           </div>
-
           {/* CONNECT */}
           <div className="footer-connect">
             <span className="footer-label">LET'S CONNECT</span>
-
             <h3>
               Have an idea?
               <span>Let's build it.</span>
             </h3>
-
             <p>
               I'm always open to interesting projects, collaborations and new
               opportunities.
             </p>
-
             <div className="footer-socials">
               <a
                 href="https://github.com/Engineer-Ayesha"
@@ -149,7 +134,6 @@ function Footer() {
               >
                 <Mail size={19} />
               </a>
-
               <a
                 href="https://wa.me/923021114882"
                 target="_blank"
@@ -175,16 +159,13 @@ function Footer() {
             </div>
           </div>
         </div>
-
         {/* BOTTOM */}
         <div className="footer-bottom">
           <p>© 2026 Ayesha. All rights reserved.</p>
-
           <p className="footer-built">Designed & built with intention.</p>
         </div>
       </div>
     </footer>
   );
 }
-
 export default Footer;

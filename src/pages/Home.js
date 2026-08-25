@@ -14,24 +14,20 @@ function Home() {
   return (
     <>
       <Hero />
-
       <main>
         <section className="featured-projects" id="work">
           <div className="section-container">
             <div className="section-heading">
               <p className="section-eyebrow">FEATURED WORK</p>
-
               <h2>
                 Selected projects
                 <span>I've built.</span>
               </h2>
-
               <p>
                 A selection of frontend projects showcasing my development
                 skills, creativity and attention to detail.
               </p>
             </div>
-
             <div className="projects-grid">
               {featuredProjects.map((project, index) => (
                 <motion.div
@@ -56,18 +52,15 @@ function Home() {
           <div className="section-container">
             <div className="section-heading">
               <p className="section-eyebrow">UX DESIGN</p>
-
               <h2>
                 Featured UX
                 <span>case studies.</span>
               </h2>
-
               <p>
                 Selected UX projects showing my approach to research, problem
                 solving and interface design.
               </p>
             </div>
-
             <div className="case-studies-grid">
               {caseStudies.map((caseStudy, index) => (
                 <motion.div
@@ -91,17 +84,14 @@ function Home() {
           <div className="section-container">
             <div className="section-heading">
               <p className="section-eyebrow">ACHIEVEMENTS</p>
-
               <h2>
                 Certificates &<span>badges.</span>
               </h2>
-
               <p>
                 Certifications and achievements that support my design,
                 development and professional skills.
               </p>
             </div>
-
             <div className="certificates-grid">
               {featuredCertificates.map((certificate, index) => (
                 <motion.div
@@ -131,5 +121,4 @@ function Home() {
     </>
   );
 }
-
 export default Home;

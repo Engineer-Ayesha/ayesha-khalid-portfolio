@@ -9,12 +9,9 @@ import currencyConverterImage from "../assets/images/projects/CurrencyConverter.
 import todoAppImage from "../assets/images/projects/ToDoApp.png";
 function ProjectDetails() {
   const { id } = useParams();
-
   const project = projects.find((item) => item.id === id);
   const currentIndex = projects.findIndex((item) => item.id === id);
-
   const previousProject = currentIndex > 0 ? projects[currentIndex - 1] : null;
-
   const nextProject =
     currentIndex < projects.length - 1 ? projects[currentIndex + 1] : null;
   const projectImages = {
@@ -25,20 +22,16 @@ function ProjectDetails() {
     "currency-converter": currencyConverterImage,
     "todo-list": todoAppImage,
   };
-
   const image = projectImages[project.id];
-
   if (!project) {
     return (
       <main className="project-details-page">
         <div className="project-details-container">
           <p className="section-eyebrow">PROJECT NOT FOUND</p>
-
           <h1>
             This project
             <span>doesn't exist.</span>
           </h1>
-
           <Link to="/projects" className="project-details-back">
             <ArrowLeft size={18} />
             Back to Projects
@@ -47,7 +40,6 @@ function ProjectDetails() {
       </main>
     );
   }
-
   return (
     <main className="project-details-page">
       <section className="project-details-hero">
@@ -56,9 +48,7 @@ function ProjectDetails() {
             <ArrowLeft size={17} />
             Back to Projects
           </Link>
-
           <p className="section-eyebrow">{project.category}</p>
-
           <h1>{project.title}</h1>
           <div className="project-details-image-wrapper">
             <img
@@ -67,11 +57,9 @@ function ProjectDetails() {
               className="project-details-image"
             />
           </div>
-
           <div className="project-details-long-description">
             <p>{project.longDescription}</p>
           </div>
-
           <div className="project-details-actions">
             <a
               href={project.live}
@@ -82,7 +70,6 @@ function ProjectDetails() {
               View Live Project
               <ArrowUpRight size={18} />
             </a>
-
             <a
               href={project.github}
               target="_blank"
@@ -92,7 +79,6 @@ function ProjectDetails() {
               View GitHub
             </a>
           </div>
-
           <div className="project-details-technologies">
             {project.technologies.map((technology) => (
               <span key={technology}>{technology}</span>
@@ -110,13 +96,11 @@ function ProjectDetails() {
               <ArrowLeft size={16} />
               Previous Project
             </span>
-
             <strong>{previousProject.title}</strong>
           </Link>
         ) : (
           <div />
         )}
-
         {nextProject ? (
           <Link
             to={`/projects/${nextProject.id}`}
@@ -126,7 +110,6 @@ function ProjectDetails() {
               Next Project
               <ArrowRight size={16} />
             </span>
-
             <strong>{nextProject.title}</strong>
           </Link>
         ) : (
@@ -136,5 +119,4 @@ function ProjectDetails() {
     </main>
   );
 }
-
 export default ProjectDetails;
